@@ -1,1 +1,2 @@
--canvas
+- canvas
+- White border + black stroke for polygons
