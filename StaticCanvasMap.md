@@ -73,10 +73,13 @@ data: [{
 
 You can get into more detail about the definition [here](Layers).
 
-
 ### Class members
 
 <a name="init" href="#init">#</a> **init**: function() {}
 
 Initializes canvas and paints the initial map. If this function is not called, the canvas will stay empty.
+
+<a name="paint" href="#paint">#</a> **paint**: function() {}
+
+Repaints the map. This will not call the static functions of the [layer](Layers) definition, but instead will render the static part from a saved image.
 
