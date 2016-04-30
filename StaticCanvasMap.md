@@ -10,7 +10,7 @@ This can be any term that works with d3.select() and is used to lookup the eleme
 element: ".container"
 ```
 
-<a name="width" href="#width">#</a> **width** (optional): number
+<a name="width" href="#width">#</a> **width**: number (optional)
 
 Takes a value with the desired width of the map. If width is not specified, spam.js will use the width of the parent element.
 
@@ -18,21 +18,24 @@ Takes a value with the desired width of the map. If width is not specified, spam
 width: 960
 ```
 
-#### height (optional)
+<a name="height" href="#height">#</a> **height**: number (optional)
+
 Takes a value with the desired height of the map. If height is not specified, spam.js will automagically define it by using the minimum height needed for the map.
 
 ```javascript
 height: 500
 ```
 
-#### zoomScale (optional)
+<a name="zoomscale" href="#zoomscale">#</a> **zoomScale**: number (optional)
+
 Takes a value between `0` and `1` which sets the zooming factor of the map. The default value is 0.5.
 
 ```javascript
 zoomScaleFactor: 0.5
 ```
 
-#### projection (optional)
+<a name="projection" href="#projection">#</a> **projection**: [`d3.geo.projection`](https://github.com/mbostock/d3/wiki/Geo-Projections) (optional)
+
 You can specify a projection to override the default (mercator). Declare it the same way as you would in D3, as it supports the usual stuff (`translate`, `center`, `scale`).
 
 It supports custom projections, so you are able to use a projection from [`d3.geo.projection`](https://github.com/d3/d3-geo-projection/) or [`d3-composite-projections`](https://github.com/rveciana/d3-composite-projections) if you load them before:
@@ -43,7 +46,8 @@ projection: d3.geo.robinson()
     .scale(1000)
 ```
 
-#### data
+<a name="data" href="#data">#</a> **data**: array
+
 This is an array of objects that define what will be rendered by spam.js. spam.js can render multiple datasets, the first element in the array gets painted first. The only mandatory property is *features* which takes a [FeatureCollection](https://github.com/mbostock/topojson/wiki/API-Reference#feature).
 
 ```javascript
