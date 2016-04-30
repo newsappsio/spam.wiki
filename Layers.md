@@ -27,6 +27,8 @@ A layer is a specific object in the data array that is passed into the construct
 }
 ```
 
+You can see how each layer defines the features it wants to render and then uses different functions to draw them. To understand the general purpose of this split, please read the [top-level README](https://github.com/lukasappelhans/spam.js).
+
 #### Properties
 
 TODO Put an example first, to see this in-action.
