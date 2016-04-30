@@ -1,8 +1,8 @@
-## Constructor
+### Constructor
 
 The constructor takes one parameter with the following members.
 
-### element
+#### element
 This can be any term that works with d3.select() and is used to lookup the element that is used as the parent of the DOM-elements the spam.js code will create.
 
 ```javascript
@@ -16,14 +16,14 @@ Takes a value with the desired width of the map. If width is not specified, spam
 width: 960
 ```
 
-### height (optional)
+#### height (optional)
 Takes a value with the desired height of the map. If height is not specified, spam.js will automagically define it by using the minimum height needed for the map.
 
 ```javascript
 height: 500
 ```
 
-### zoomScale (optional)
+#### zoomScale (optional)
 Takes a value between `0` and `1` which sets the zooming factor of the map. The default value is 0.5.
 
 ```javascript
@@ -41,7 +41,7 @@ projection: d3.geo.robinson()
     .scale(1000)
 ```
 
-### data
+#### data
 This is an array of objects that define what will be rendered by spam.js. spam.js can render multiple datasets, the first element in the array gets painted first. The only mandatory property is *features* which takes a [FeatureCollection](https://github.com/mbostock/topojson/wiki/API-Reference#feature).
 
 ```javascript
@@ -65,7 +65,7 @@ data: [{
 ]
 ```
 
-#### Properties
+##### Properties
 
 TODO Put an example first, to see this in-action.
 
@@ -73,7 +73,7 @@ TODO Put an example first, to see this in-action.
 
 The TopoJSON FeatureCollection you want to paint.
 
-##### static
+###### static
 
 The following functions are used to construct the static part of the map.
 
@@ -89,7 +89,7 @@ The main painting event. This is where you can use canvas to paint the stroke of
 
 It gets called once after all calls to `paintfeature` are done. You can use this event to create objects on the top of the map like labels, annotations, circles or bubbles.
 
-##### dynamic
+###### dynamic
 
 The following functions are used for dynamic painting. These functions get called a lot more often than the static ones, be careful when putting performance critical tasks in there.
 
@@ -108,6 +108,6 @@ This function gets called after the static image gets painted. It takes `paramet
 This function gets called everytime the user clicks on the canvas. The 'd' parameter will be the clicked feature or null, in case the click was not on any feature.
 
 
-## init
+### init
 
-## paint
+### paint
