@@ -2,7 +2,8 @@
 
 The constructor takes one parameter with the following members.
 
-#### element
+<a name="element" href="#element">#</a> **element**: string
+
 This can be any term that works with d3.select() and is used to lookup the element that is used as the parent of the DOM-elements the spam.js code will create.
 
 ```javascript
