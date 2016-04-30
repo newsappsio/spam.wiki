@@ -99,11 +99,11 @@ Both functions get called when the map needs to be repainted, but the constraint
 
 This function gets called before the static image gets painted on the map. This makes it the first thing that gets called after the canvas is cleared. It takes `parameters` and `hover`, which contains the properties of the current hovered object.
 
-<a name="dynamicpostpaint" href="README.md#dynamicpostpaint">#</a> **postpaint**: function(parameters, hover) {}
+<a name="dynamicpostpaint" href="#dynamicpostpaint">#</a> **postpaint**: function(parameters, hover) {}
 
 This function gets called after the static image gets painted. It takes `parameters` and `hover`, which contains the properties of the current hovered object. This is also useful for creating tooltips.
 
-<a name="click" href="README.md#click">#</a> **click**: function(parameters, d) {}
+<a name="click" href="#click">#</a> **click**: function(parameters, d) {}
 
 This function gets called everytime the user clicks on the canvas. The 'd' parameter will be the clicked feature or null, in case the click was not on any feature.
 
