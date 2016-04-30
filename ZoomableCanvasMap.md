@@ -1,3 +1,6 @@
+### Constructor
+
+ZoomableCanvasMap takes one parameter object with the same properties as [StaticCanvasMap](StaticCanvasMap). Additionally you can define the following property.
 
 <a name="zoomscale" href="#zoomscale">#</a> **zoomScale**: number (optional)
 
@@ -6,3 +9,5 @@ This should be a number between 0 and 1, it defines how much the map zooms into 
 ```javascript
 zoomScale: 0.7
 ```
+
+### Class members
