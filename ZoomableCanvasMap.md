@@ -11,3 +11,5 @@ zoomScale: 0.7
 ```
 
 ### Class members
+
+ZoomableCanvasMap supports the [init](StaticCanvasMap#init) and [paint](StaticCanvasMap#paint) functions of [StaticCanvasMap](StaticCanvasMap).
