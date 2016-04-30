@@ -1,5 +1,33 @@
+This page goes into detail how the definition of map layers works in spam.js.
 
-##### Properties
+A layer is a specific object in the data array that is passed into the constructor of each class. A typical layer definition looks like the following:
+
+```javascript
+{
+    features: topojson.feature(d, d.objects["provincias"]),
+    static: {
+        paintfeature: function(parameters, d) {
+            parameters.context.fillStyle = "red"
+            parameters.context.fill()
+        }
+    },
+    dynamic: {
+        postpaint: function(parameters, hover) {
+            if (!hover)
+                return
+            parameters.context.beginPath()
+            parameters.context.lineWidth = 1 / parameters.scale
+            parameters.path(hover)
+            parameters.context.stroke()
+        }
+    },
+    click: function(parameters, d) {
+        parameters.map.zoom(d)
+    }
+}
+```
+
+#### Properties
 
 TODO Put an example first, to see this in-action.
 
@@ -7,7 +35,7 @@ TODO Put an example first, to see this in-action.
 
 The TopoJSON FeatureCollection you want to paint.
 
-###### static
+##### static
 
 The following functions are used to construct the static part of the map.
 
