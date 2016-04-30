@@ -26,14 +26,6 @@ Takes a value with the desired height of the map. If height is not specified, sp
 height: 500
 ```
 
-<a name="zoomscale" href="#zoomscale">#</a> **zoomScale**: number (optional)
-
-Takes a value between `0` and `1` which sets the zooming factor of the map. The default value is 0.5.
-
-```javascript
-zoomScaleFactor: 0.5
-```
-
 <a name="projection" href="#projection">#</a> **projection**: [d3.geo.projection](https://github.com/mbostock/d3/wiki/Geo-Projections) (optional)
 
 You can specify a projection to override the default (mercator). Declare it the same way as you would in D3, as it supports the usual stuff (`translate`, `center`, `scale`).
