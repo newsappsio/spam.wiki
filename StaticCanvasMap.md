@@ -112,6 +112,9 @@ This function gets called everytime the user clicks on the canvas. The 'd' param
 ***test***
 
 
-### init
+### Class members
 
-### paint
+<a name="init" href="#init">#</a> **init**: function() {}
+
+Initializes canvas and paints the initial map. If this function is not called, the canvas will stay empty.
+
