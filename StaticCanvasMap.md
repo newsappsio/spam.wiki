@@ -48,7 +48,7 @@ projection: d3.geo.robinson()
 
 <a name="data" href="#data">#</a> **data**: array
 
-This is an array of objects that define what will be rendered by spam.js. spam.js can render multiple datasets, the first element in the array gets painted first. The only mandatory property is *features* which takes a [FeatureCollection](https://github.com/mbostock/topojson/wiki/API-Reference#feature).
+This is an array of objects that define what will be rendered by spam.js. spam.js can render multiple layers, the first element in the array gets painted first. The only mandatory property is *features* which takes a [FeatureCollection](https://github.com/mbostock/topojson/wiki/API-Reference#feature).
 
 ```javascript
 data: [{
@@ -70,6 +70,8 @@ data: [{
     }
 ]
 ```
+
+You can get into more detail about the definition [here](Layers).
 
 
 ### Class members
