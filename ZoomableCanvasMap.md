@@ -12,4 +12,12 @@ zoomScale: 0.7
 
 ### Class members
 
-ZoomableCanvasMap supports the [init](StaticCanvasMap#init) and [paint](StaticCanvasMap#paint) functions of [StaticCanvasMap](StaticCanvasMap).
+ZoomableCanvasMap supports the [init](StaticCanvasMap#init) and [paint](StaticCanvasMap#paint) functions of [StaticCanvasMap](StaticCanvasMap). Additionally there is the following function.
+
+<a name="zoom" href="#zoom">#</a> **zoom**: function(feature) {}
+
+This function zooms into the map using the bounds of the given feature. The [zoomScale](#zoomScale) property defines how much.
+
+```javascript
+map.zoom(feature)
+```
