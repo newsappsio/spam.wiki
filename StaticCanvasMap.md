@@ -66,6 +66,9 @@ data: [{
 ```
 
 #### Properties
+
+TODO Put an example first, to see this in-action.
+
 <a name="features" href="README.md#features">#</a> **features**: topojson.feature(d, d.objects["map"]).
 
 The TopoJSON FeatureCollection you want to paint.
