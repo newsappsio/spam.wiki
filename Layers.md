@@ -37,7 +37,7 @@ The following paragraph details the different members each layer definition can 
 
 The TopoJSON FeatureCollection you want to paint.
 
-##### <a name="static" href="#static">#</a> **static**: object (optional)
+#### <a name="static" href="#static">#</a> **static**: object (optional)
 
 The static object can have the following functions.
 
