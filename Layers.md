@@ -41,7 +41,7 @@ The TopoJSON FeatureCollection you want to paint.
 
 The static object can have the following functions.
 
-<a name="prepaint" href="#prepaint">#</a> **prepaint**: function(parameters, d) {}
+<a name="prepaint" href="#prepaint">#</a> *prepaint*: function(parameters, d) {}
 
 Fires up before `paintfeature` and is useful for creating elements that only need to be painted once, for example [graticules](http://support.esri.com/en/knowledgebase/GISDictionary/term/graticule).
 
