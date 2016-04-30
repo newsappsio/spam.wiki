@@ -9,7 +9,7 @@ This can be any term that works with d3.select() and is used to lookup the eleme
 element: ".container"
 ```
 
-### width (optional)
+#### width (optional)
 Takes a value with the desired width of the map. If width is not specified, spam.js will use the width of the parent element.
 
 ```javascript
@@ -30,7 +30,7 @@ Takes a value between `0` and `1` which sets the zooming factor of the map. The 
 zoomScaleFactor: 0.5
 ```
 
-### projection (optional)
+#### projection (optional)
 You can specify a projection to override the default (mercator). Declare it the same way as you would in D3, as it supports the usual stuff (`translate`, `center`, `scale`).
 
 It supports custom projections, so you are able to use a projection from [`d3.geo.projection`](https://github.com/d3/d3-geo-projection/) or [`d3-composite-projections`](https://github.com/rveciana/d3-composite-projections) if you load them before:
@@ -106,6 +106,10 @@ This function gets called after the static image gets painted. It takes `paramet
 <a name="click" href="README.md#click">#</a> **click**: function(parameters, d) {}
 
 This function gets called everytime the user clicks on the canvas. The 'd' parameter will be the clicked feature or null, in case the click was not on any feature.
+
+*test*
+**test**
+***test***
 
 
 ### init
