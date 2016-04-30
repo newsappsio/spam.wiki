@@ -29,17 +29,17 @@ A layer is a specific object in the data array that is passed into the construct
 
 You can see how each layer defines the features it wants to render and then uses different functions to draw them. To understand the general purpose of this split, please read the [top-level README](https://github.com/lukasappelhans/spam.js).
 
-#### Properties
+The following paragraph details the different members each layer definition can have.
 
-TODO Put an example first, to see this in-action.
+#### Properties
 
 <a name="features" href="#features">#</a> **features**: topojson.feature(d, d.objects["map"]).
 
 The TopoJSON FeatureCollection you want to paint.
 
-##### static
+<a name="static" href="#static">#</a> **static**: object (optional)
 
-The following functions are used to construct the static part of the map.
+The static object can have the following functions.
 
 <a name="prepaint" href="#prepaint">#</a> **prepaint**: function(parameters, d) {}
 
@@ -53,7 +53,7 @@ The main painting event. This is where you can use canvas to paint the stroke of
 
 It gets called once after all calls to `paintfeature` are done. You can use this event to create objects on the top of the map like labels, annotations, circles or bubbles.
 
-###### dynamic
+<a name="dynamic" href="#dynamic">#</a> **dynamic**: object (optional)
 
 The following functions are used for dynamic painting. These functions get called a lot more often than the static ones, be careful when putting performance critical tasks in there.
 
@@ -70,7 +70,3 @@ This function gets called after the static image gets painted. It takes `paramet
 <a name="click" href="#click">#</a> **click**: function(parameters, d) {}
 
 This function gets called everytime the user clicks on the canvas. The 'd' parameter will be the clicked feature or null, in case the click was not on any feature.
-
-*test*
-**test**
-***test***
