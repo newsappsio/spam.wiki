@@ -10,7 +10,8 @@ This can be any term that works with d3.select() and is used to lookup the eleme
 element: ".container"
 ```
 
-#### width (optional)
+<a name="width" href="#width">#</a> **width**: number (optional)
+
 Takes a value with the desired width of the map. If width is not specified, spam.js will use the width of the parent element.
 
 ```javascript
