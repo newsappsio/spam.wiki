@@ -12,7 +12,7 @@ A layer is a specific object in the data array that is passed into the construct
         }
     },
     dynamic: {
-        postpaint: function(parameters, hover) {
+        postpaint: function(parameters) {
             if (!hover)
                 return
             parameters.context.beginPath()
@@ -24,6 +24,10 @@ A layer is a specific object in the data array that is passed into the construct
     events: {
         click: function(parameters, d) {
             parameters.map.zoom(d)
+        },
+        hover: function(parameters, d) {
+            hover = d
+            parameters.map.paint()
         }
     }
 }
@@ -59,15 +63,15 @@ It gets called once after all calls to `paintfeature` are done. You can use this
 
 The following functions are used for dynamic painting. These functions get called a lot more often than the static ones, be careful when putting performance critical tasks in there.
 
-Both functions get called when the map needs to be repainted, but the constraints are not touched. For example when the mouse moves over a different feature, these functions be called.
+Both functions get called when the map gets repainted. Repaints usually have to be triggered manually, for example in the hover event handler.
 
-<a name="dynamicprepaint" href="#dynamicprepaint">#</a> *prepaint*: function(parameters, hover) {}
+<a name="dynamicprepaint" href="#dynamicprepaint">#</a> *prepaint*: function(parameters) {}
 
-This function gets called before the static image gets painted on the map. This makes it the first thing that gets called after the canvas is cleared. It takes `parameters` and `hover`, which contains the properties of the current hovered object.
+This function gets called before the static image gets painted on the map. This makes it the first thing that gets called after the canvas is cleared.
 
-<a name="dynamicpostpaint" href="#dynamicpostpaint">#</a> *postpaint*: function(parameters, hover) {}
+<a name="dynamicpostpaint" href="#dynamicpostpaint">#</a> *postpaint*: function(parameters) {}
 
-This function gets called after the static image gets painted. It takes `parameters` and `hover`, which contains the properties of the current hovered object. This is also useful for creating tooltips.
+This function gets called after the static image gets painted.
 
 <a name="events" href="#events">#</a> **events**: object (optional)
 
