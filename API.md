@@ -56,7 +56,7 @@ d3.json("world-50m.json", function(error, d) {
                     paintfeature: function(parameters, d) {
                         // painting code (fill and map stroke)
                     },
-                    postpaint: function(parameters, d) {
+                    postpaint: function(parameters) {
                         // postpaint code (labels and data visualization: bubbles, circles, etc)
                     }
                 },
