@@ -21,13 +21,15 @@ A layer is a specific object in the data array that is passed into the construct
             parameters.context.stroke()
         }
     },
-    click: function(parameters, d) {
-        parameters.map.zoom(d)
+    events: {
+        click: function(parameters, d) {
+            parameters.map.zoom(d)
+        }
     }
 }
 ```
 
-You can see how each layer defines the features it wants to render and then uses different functions to draw them. To understand the general purpose of this split, please read the [top-level README](https://github.com/lukasappelhans/spam.js).
+You can see how each layer defines the features it wants to render and then uses different functions to draw them. To understand the general purpose of this split, please read the [top-level README](https://github.com/lukasappelhans/spam.js). You can also define different event handlers.
 
 The following paragraph details the different members each layer definition can have.
 
@@ -67,6 +69,14 @@ This function gets called before the static image gets painted on the map. This 
 
 This function gets called after the static image gets painted. It takes `parameters` and `hover`, which contains the properties of the current hovered object. This is also useful for creating tooltips.
 
-<a name="click" href="#click">#</a> **click**: function(parameters, d) {}
+<a name="events" href="#events">#</a> **events**: object (optional)
+
+The following objects are useful to handle events/interactions with the map.
+
+<a name="click" href="#click">#</a> *click*: function(parameters, d) {}
 
 This function gets called everytime the user clicks on the canvas. The 'd' parameter will be the clicked feature or null, in case the click was not on any feature.
+
+<a name="hover" href="#hover">#</a> *hover*: function(parameters, d) {}
+
+This function gets called everytime the hovered feature changes. If the mouse is not over any feature, the 'd' parameter will be null.
