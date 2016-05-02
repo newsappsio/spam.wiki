@@ -8,8 +8,6 @@ d3.json("world-50m.json", function(error, d) {
 
     var map = new StaticCanvasMap({
         element: "body",
-        width: 960,
-        projection: d3.geo.robinson(),
         data: [
             {
                 features: topojson.feature(d, d.objects["countries"]),
