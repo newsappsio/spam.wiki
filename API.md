@@ -71,4 +71,4 @@ d3.json("world-50m.json", function(error, d) {
 })
 ```
 
-This is not definitive, as having multiple objects in the `data` definition allows to paint multiple features on the same canvas. Or just fire a click event on a static map to create [extravagant interactions](http://bl.ocks.org/martgnz/1b731e38bd106c0c4028819cf812da5e).
+This is not definitive, as having multiple objects in the `data` definition allows to paint multiple features on the same canvas. Or you can fire a click event on a static map to create [extravagant interactions](http://bl.ocks.org/martgnz/1b731e38bd106c0c4028819cf812da5e).
