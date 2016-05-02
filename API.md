@@ -70,3 +70,5 @@ d3.json("world-50m.json", function(error, d) {
     map.init()
 })
 ```
+
+spam.js is mostly an abstraction layer for painting and event handling, so you're free to customise your maps. For example, having multiple objects in the `data` definition allows to paint multiple features on the same canvas. Or firing a click event on a static map for creating [extravagant interactions](http://bl.ocks.org/martgnz/1b731e38bd106c0c4028819cf812da5e).
