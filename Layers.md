@@ -4,10 +4,10 @@ A layer is a specific object in the data array that is passed into the construct
 
 ```javascript
 {
-    features: topojson.feature(d, d.objects["provincias"]),
+    features: topojson.feature(d, d.objects["map"]),
     static: {
         paintfeature: function(parameters, d) {
-            parameters.context.fillStyle = "red"
+            parameters.context.fillStyle = "black"
             parameters.context.fill()
         }
     },
