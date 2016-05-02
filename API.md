@@ -61,8 +61,8 @@ d3.json("world-50m.json", function(error, d) {
                     }
                 },
                 dynamic: {
-                    postpaint: function(parameters, hover) {
-                        // dynamic code (tooltips, etc)
+                    postpaint: function(parameters) {
+                        // dynamic painting code (hover visualization, etc)
                     }
                 },
                 events: {
