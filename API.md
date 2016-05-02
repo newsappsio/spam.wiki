@@ -15,18 +15,18 @@ d3.json("world-50m.json", function(error, d) {
                 features: topojson.feature(d, d.objects["countries"]),
                 static: {
                     prepaint: function(parameters) {
-                       // prepaint code
+                       // prepaint code (graticules, legends...)
                     },
                     paintfeature: function(parameters, d) {
-                        // painting code
+                        // painting code (fill and map stroke)
                     },
                     postpaint: function(parameters, d) {
-                        // postpaint code
+                        // postpaint code (labels and data visualization: bubbles, circles, etc)
                     }
                 },
                 dynamic: {
                     postpaint: function(parameters, hover) {
-                        // dynamic code
+                        // dynamic code (tooltips, etc)
                     }
                 }
             }
