@@ -2,7 +2,7 @@ spam.js exports two classes: [StaticCanvasMap](StaticCanvasMap) and [ZoomableCan
 
 The definition is quite versatile, as having multiple objects in the `data` definition allows to paint [multiple features](http://bl.ocks.org/martgnz/77b3b5a94e3146e92425636e66776ab7) on the same canvas. Another example: the click event is not only useful for a zoomable map, you can fire a click event on a static map to create [extravagant interactions](http://bl.ocks.org/martgnz/1b731e38bd106c0c4028819cf812da5e).
 
-## StaticCanvasMap
+## [StaticCanvasMap](StaticCanvasMap)
 ```javascript
 d3.json("world-50m.json", function(error, d) {
     topojson.presimplify(d)
@@ -40,7 +40,7 @@ d3.json("world-50m.json", function(error, d) {
 })
 ```
 
-## ZoomableCanvasMap
+## [ZoomableCanvasMap](ZoomableCanvasMap)
 ```javascript
 d3.json("world-50m.json", function(error, d) {
     topojson.presimplify(d)
