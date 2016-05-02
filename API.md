@@ -22,8 +22,13 @@ d3.json("world-50m.json", function(error, d) {
                     }
                 },
                 dynamic: {
-                    postpaint: function(parameters, hover) {
-                        // dynamic code (tooltips, etc)
+                    postpaint: function(parameters) {
+                        // dynamic code (paint current element, etc)
+                    }
+                },
+                events: {
+                    hover: function(parameters, d) {
+                        // handle hover event (repaint the map, update tooltip, etc)
                     }
                 }
             }
@@ -60,8 +65,10 @@ d3.json("world-50m.json", function(error, d) {
                         // dynamic code (tooltips, etc)
                     }
                 },
-                click: function(parameters, d) {
-                    // click code here (zoom)
+                events: {
+                    click: function(parameters, d) {
+                        // click code here (zoom)
+                    }
                 }
             }
         ]
