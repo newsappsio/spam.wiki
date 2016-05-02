@@ -1,6 +1,6 @@
 spam.js exports two classes: [StaticCanvasMap](StaticCanvasMap) and [ZoomableCanvasMap](ZoomableCanvasMap). The only difference between them is that the latter provides a *zoom* function which takes a feature as parameter.
 
-
+## StaticCanvasMap
 ```javascript
 d3.json("world-50m.json", function(error, d) {
     topojson.presimplify(d)
@@ -38,8 +38,7 @@ d3.json("world-50m.json", function(error, d) {
 })
 ```
 
-And this is how you define a zoomable map:
-
+## ZoomableCanvasMap
 ```javascript
 d3.json("world-50m.json", function(error, d) {
     topojson.presimplify(d)
