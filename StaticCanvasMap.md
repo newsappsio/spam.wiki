@@ -30,7 +30,7 @@ height: 500
 
 You can specify a projection to override the default (mercator). Declare it the same way as you would in D3, as it supports the usual stuff (`translate`, `center`, `scale`).
 
-It supports custom projections, so you are able to use a projection from [`d3.geo.projection`](https://github.com/d3/d3-geo-projection/) or [`d3-composite-projections`](https://github.com/rveciana/d3-composite-projections) if you load them before:
+It supports custom projections, so you are able to use a projection from [`d3.geo.projection`](https://github.com/d3/d3-geo-projection/) or [`d3-composite-projections`](https://github.com/rveciana/d3-composite-projections) if you load them before ([live example](http://bl.ocks.org/martgnz/d8bc3d6c29e712e3255f095671a51967)): 
 
 ```javascript
 projection: d3.geo.robinson()
@@ -49,7 +49,7 @@ data: [{
 }]
 ```
 
-You can also nest different objects if you need to paint multiple maps.
+You can also nest different objects if you need to paint multiple maps ([live example](http://bl.ocks.org/martgnz/77b3b5a94e3146e92425636e66776ab7)):
 
 ```javascript
 data: [{
