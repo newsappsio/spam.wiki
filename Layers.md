@@ -27,6 +27,7 @@ A layer is a specific object in the data array that is passed into the construct
         },
         hover: function(parameters, d) {
             hover = d
+
             parameters.map.paint()
         }
     }
