@@ -15,6 +15,7 @@ A layer is a specific object in the data array that is passed into the construct
         postpaint: function(parameters) {
             if (!hover)
                 return
+
             parameters.context.beginPath()
             parameters.context.lineWidth = 1 / parameters.scale
             parameters.path(hover)
