@@ -1,4 +1,4 @@
-![](https://cloud.githubusercontent.com/assets/1236790/14952933/3679edc8-1065-11e6-920a-207f8443f141.png)
+![spam-min](https://cloud.githubusercontent.com/assets/1236790/15569583/cfbbf790-2331-11e6-8526-05fdd11b6b5e.png)
 ## Spam
 - [API](API)
 - [Gallery](Gallery)
