@@ -38,6 +38,8 @@ projection: d3.geo.robinson()
     .scale(1000)
 ```
 
+You can get the projection inside the painting methods with `parameters.projection`. This is useful to paint projection borders ([example](http://bl.ocks.org/martgnz/42a335b8b01f5f7e8dc35f0eef9365a6)).
+
 <a name="data" href="#data">#</a> **data**: array
 
 This is an array of objects that define what will be rendered by spam.js. spam.js can render multiple layers, the first element in the array gets painted first. The only mandatory property is *features* which takes a [FeatureCollection](https://github.com/mbostock/topojson/wiki/API-Reference#feature).
